@@ -1,0 +1,53 @@
+{
+  "uuid": "d63310fbf16b4344b310fbf16bd34478",
+  "language": "de",
+  "schema": {
+    "name": "Tour"
+  },
+  "fields": {
+    "public_number": "tour-1",
+    "slug": "tour-1:de",
+    "title": "Das Assyrisches Reich",
+    "description": "Die Könige im Assyrisches Reich herschten vom neunten bis zum siebten Jahrhundert v. Chr. Während dieser Zeit haben Sie ihre Paläste mit einzigartigen Monumenten und meisterhafter Relief Kunst, welche lebhaft Krieg, Ritualien, Mythologie und die Jagt veranschaulicht, verziert. Folgen Sie in den Fußstapfen dieser Meisterweke und lernen Sie mehr über die diese altertümlichen Schätze.",
+    "size": 45,
+    "duration": 30,
+    "price": 4.0,
+    "location": "Hauptsaal",
+    "image": {
+      "uuid": "868bfa8104ea42ed8bfa8104ea32edec"
+    },
+    "guides": [
+      "a9cc082bebaa4e608c082bebaa7e6093",
+      "4a22c333d71e44dfa2c333d71e54dfbb"
+    ],
+    "dates": [
+      {
+        "fields": {
+          "date": "2019-12-09T14:14:39.599Z",
+          "seats": 22
+        },
+        "microschema": {
+          "name": "TourDate"
+        }
+      },
+      {
+        "fields": {
+          "date": "2019-12-09T14:14:39.599Z",
+          "seats": 10
+        },
+        "microschema": {
+          "name": "TourDate"
+        }
+      },
+      {
+        "fields": {
+          "date": "2019-12-09T14:14:39.599Z",
+          "seats": 4
+        },
+        "microschema": {
+          "name": "TourDate"
+        }
+      }
+    ]
+  }
+}

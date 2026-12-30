@@ -1,0 +1,76 @@
+{
+	"name": "Exhibit",
+	"displayField": "name",
+	"segmentField": "slug",
+	"urlFields": [],
+	"container": true,
+	"fields": [
+		{
+			"name": "id",
+			"label": "Id",
+			"required": false,
+			"type": "string"
+		},
+		{
+			"name": "slug",
+			"label": "Slug",
+			"required": false,
+			"type": "string"
+		},
+		{
+			"name": "name",
+			"label": "Name",
+			"required": false,
+			"type": "string"
+		},
+		{
+			"name": "description",
+			"label": "Description",
+			"required": false,
+			"type": "string"
+		},
+		{
+			"name": "public_number",
+			"label": "Public number",
+			"required": false,
+			"type": "string"
+		},
+		{
+			"name": "title_image",
+			"label": "Title Image",
+			"required": false,
+			"type": "node",
+			"allow": [
+				"Image"
+			]
+		},
+		{
+			"name": "images",
+			"label": "Images",
+			"required": false,
+			"listType": "node",
+			"type": "list",
+			"allow": [
+				"Image"
+			]
+		},
+		{
+			"name": "audio",
+			"label": "Audio guide",
+			"required": false,
+			"type": "node",
+			"allow": [
+				"binary_content"
+			]
+		},
+		{
+			"name": "location",
+			"label": "Location",
+			"required": false,
+			"type": "micronode",
+			"allow": [
+				"Location"
+			]
+		}
+	]
+}

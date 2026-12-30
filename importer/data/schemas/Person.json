@@ -1,0 +1,46 @@
+{
+	"name": "Person",
+	"displayField": "email",
+	"container": false,
+	"fields": [
+		{
+			"name": "email",
+			"label": "E-Mail",
+			"required": true,
+			"type": "string"
+		},
+		{
+			"name": "title",
+			"label": "Title",
+			"required": false,
+			"type": "string"
+		},
+		{
+			"name": "firstname",
+			"label": "First name",
+			"required": true,
+			"type": "string"
+		},
+		{
+			"name": "lastname",
+			"label": "Last name",
+			"required": true,
+			"type": "string"
+		},
+		{
+			"name": "image",
+			"label": "Image",
+			"required": false,
+			"type": "node",
+			"allow": [
+				"Image"
+			]
+		},
+		{
+			"name": "quote",
+			"label": "Quote",
+			"required": false,
+			"type": "string"
+		}
+	]
+}

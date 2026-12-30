@@ -1,0 +1,17 @@
+{
+  "uuid": "860496dfe05f43858496dfe05fc385c3",
+  "language": "en",
+  "schema": {
+    "name": "Person"
+  },
+  "fields": {
+    "title": "Dr.",
+    "firstname": "Ellie",
+    "lastname": "Sattler",
+    "email": "e.sattler@bmh.demo",
+    "image": {
+      "uuid": "0b24bb191f2a45a6a4bb191f2a15a6b2"
+    },
+    "quote": "So much universe and so little time."
+  }
+}
